@@ -1,0 +1,27 @@
+.DS_Store
+
+# Cursor / local IDE
+.cursor/
+
+# Node / logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Prevent root accidental lockfile
+package-lock.json
+
+# EmDash project artifacts (template already ignores many, keep belt+suspenders)
+emdash-blog/node_modules/
+emdash-blog/dist/
+emdash-blog/.astro/
+emdash-blog/uploads/
+emdash-blog/data.db
+emdash-blog/data.db-*
+
+# Environment secrets
+emdash-blog/.env
+emdash-blog/.env.*
+!emdash-blog/.env.example
